@@ -6,8 +6,8 @@ permalink: /
 hero:
   title: RNA steers <span class="phrase">cell fate</span>
   text: >-
-    From microRNAs to mRNA tails, <span class="phrase">we decode</span> how RNA
-    makes a cell what it is
+    From microRNAs to mRNA tails, <span class="phrase">we decode</span> the
+    regulatory grammar of RNA
   buttons:
     - { label: See our research, url: /research/ }
     - { label: Meet the people, url: /people/, style: outline }
