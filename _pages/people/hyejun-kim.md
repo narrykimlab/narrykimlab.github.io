@@ -30,9 +30,9 @@ and for building clean reference sets of mRNAs.
 
 ## Current project
 
-**Codename HAIRPIN ORACLE.** Every primary microRNA folds into a hairpin,
+**Codename DroshaNet.** Every primary microRNA folds into a hairpin,
 and the Microprocessor (DROSHA–DGCR8) decides whether to cut it.
-HAIRPIN ORACLE is a deep neural network that reads an RNA sequence
+DroshaNet is a deep neural network that reads an RNA sequence
 and predicts how efficiently that cut will happen, for any pri-miRNA,
 including ones nobody has tested yet.
 The goal is to turn high-throughput measurements into a map of the whole

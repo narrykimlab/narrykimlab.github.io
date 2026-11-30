@@ -40,8 +40,8 @@ and Siamese who accompanied his journey from Chicago to Seoul.
 ## Education
 
 <ul class="chronological">
-  <li><span>2017–2022</span> Ph.D. in Genetics, Genomics &amp; Systems Biology, University of Chicago</li>
-  <li><span>2010–2014</span> B.S. in Molecular Biophysics &amp; Biochemistry, Yale University</li>
+  <li><span>2016–2022</span> Ph.D. in Genetics, Genomics &amp; Systems Biology, University of Chicago</li>
+  <li><span>2011–2015</span> B.S. in Molecular Biophysics &amp; Biochemistry, Yale University</li>
 </ul>
 
 {% include publication_in_profile.html %}

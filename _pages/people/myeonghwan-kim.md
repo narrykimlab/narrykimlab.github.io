@@ -20,8 +20,7 @@ co-first author of a study showing that the LARP1–PABP complex protects
 short poly(A) tails from deadenylation, a critical determinant of mRNA decay (*Nature Structural & Molecular
 Biology*, 2023).
 
-Myeonghwan has also contributed to work on the long non-coding RNAs of
-human cytomegalovirus (*Scientific Reports*, 2022) and on innate immune
+Myeonghwan has also contributed to studies of host–foreign RNA interactions, including human cytomegalovirus long non-coding RNAs (*Scientific Reports*, 2022) and innate immune
 responses to mRNA vaccines (*Nature Communications*, 2024).
 
 His current research focuses on uncovering new mechanisms of mRNA regulation and translating these insights into mRNA medicines.
