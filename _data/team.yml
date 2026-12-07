@@ -31,7 +31,7 @@
   intro: "Combing viral genomes for regulatory RNA elements"
   email: "daeun7291@gmail.com"
   link: da-eun-choi
-  has_profile: true
+  has_profile: false
   category: research-assistant
   sort-key: choi-da-eun
   active: true
@@ -123,7 +123,7 @@
   intro: "Supporting research and keeping the lab running"
   email: "ing0614@gmail.com"
   link: jihye-yang
-  has_profile: true
+  has_profile: false
   category: research-assistant
   sort-key: yang-jihye
   active: true
@@ -203,7 +203,7 @@
   info: Research Technician
   intro: "Getting the lab whatever it needs, often before it asks"
   link: sunyoung-bang
-  has_profile: true
+  has_profile: false
   category: research-assistant
   sort-key: bang-sunyoung
   active: true
