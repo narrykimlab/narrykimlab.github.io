@@ -333,14 +333,34 @@ module Jekyll
           unless p["date"].to_s.match?(/\A(#{MONTHS.join("|")}) \d{4}\z/)
             problem("photos", p, i, "date #{p["date"].inspect} is not like \"May 2025\"")
           end
+          if p.key?("photos")
+            check_photo_set(p, i)
+            next
+          end
           file = p["youtube"] ? p["thumb"] : p["photo"]
           if p["youtube"] && p["photo"]
             problem("photos", p, i, "has both `youtube` and `photo`; a video's picture is `thumb`")
           elsif file.nil?
-            problem("photos", p, i, p["youtube"] ? "a video needs a `thumb`" : "needs a `photo` or a `youtube` id")
+            problem("photos", p, i, p["youtube"] ? "a video needs a `thumb`" : "needs a `photo`, `photos` or a `youtube` id")
           elsif !source_file?("images/photos/#{file}")
             problem("photos", p, i, "images/photos/#{file} does not exist")
           end
+        end
+      end
+
+      # Several photos in one card (_pages/photos.md): a list of files, the
+      # first of them on the card.
+      def check_photo_set(p, i)
+        if p["photo"] || p["youtube"]
+          problem("photos", p, i, "has `photos` beside `photo` or `youtube`; an entry takes one of them")
+        end
+        unless p["photos"].is_a?(Array) && p["photos"].any?
+          problem("photos", p, i, "`photos` must be a list of files")
+          return
+        end
+        p["photos"].each do |file|
+          next if source_file?("images/photos/#{file}")
+          problem("photos", p, i, "images/photos/#{file} does not exist")
         end
       end
 

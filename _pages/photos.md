@@ -11,7 +11,9 @@ permalink: /photos/
   _data/photos.yml, in the periods it groups the entries by, newest first.
   A photo links to its full-size file, which js/site.js opens in the viewer
   below (data-lightbox; the date and caption ride along for its caption); a
-  video's thumbnail links to YouTube.
+  video's thumbnail links to YouTube. An entry with several `photos` is one
+  card: the first photo, marked with how many there are, and a link to each of
+  the others, which only the viewer shows (as text links without scripts).
 {%- endcomment %}
 {%- assign periods = site.data.photos | group_by: "period" %}
 {%- for period in periods %}
@@ -24,7 +26,11 @@ permalink: /photos/
 {%- if item.youtube %}
 <a href="https://www.youtube.com/watch?v={{ item.youtube }}">{% picture photo images/photos/{{ item.thumb }} alt="Video: {{ item.caption | default: item.date }}" loading="lazy" %}<span class="photo-play">{% include icon.html name="play" %}</span></a>
 {%- else %}
-<a href="{{ '/images/photos/' | append: item.photo | relative_url }}" data-lightbox data-date="{{ item.date }}" data-caption="{{ item.caption | escape }}">{% picture photo images/photos/{{ item.photo }} alt="{{ item.caption | default: 'Lab photo' }}, {{ item.date }}" loading="lazy" %}</a>
+{%- assign cover = item.photo | default: item.photos.first %}
+<a href="{{ '/images/photos/' | append: cover | relative_url }}" data-lightbox data-date="{{ item.date }}" data-caption="{{ item.caption | escape }}">{% picture photo images/photos/{{ cover }} alt="{{ item.caption | default: 'Lab photo' }}, {{ item.date }}" loading="lazy" %}{% if item.photos.size > 1 %}<span class="photo-count">{{ item.photos.size }} photos</span>{% endif %}</a>
+{%- for photo in item.photos offset:1 %}
+<a class="photo-more" href="{{ '/images/photos/' | append: photo | relative_url }}" data-lightbox data-date="{{ item.date }}" data-caption="{{ item.caption | escape }}">{{ item.caption | default: 'Lab photo' }}, {{ item.date }}, photo {{ forloop.index | plus: 1 }} of {{ item.photos.size }}</a>
+{%- endfor %}
 {%- endif %}
 <figcaption><span class="team-role">{{ item.date }}</span>{{ item.caption }}</figcaption>
 </figure>

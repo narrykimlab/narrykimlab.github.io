@@ -1,6 +1,8 @@
 # The photos page, newest first, in the periods it groups them by. A photo
 # is a file in images/photos/; a video is a YouTube id, shown as its
-# thumbnail (`thumb`, also in images/photos/) linking to YouTube.
+# thumbnail (`thumb`, also in images/photos/) linking to YouTube. For several
+# photos in one card, list the files under `photos` instead of `photo`; the
+# card shows the first, and the viewer goes through them all.
 
 - period: 2021–2025
   date: November 2025

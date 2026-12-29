@@ -1923,6 +1923,33 @@ blockquote {
     background: var(--ink);
 }
 
+/* A card of several photos: how many, in the corner of the first. */
+.photo-count {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    padding: 3px 10px;
+    border-radius: 8px;
+    background: var(--ink);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+/* The others are links for the viewer (js/site.js), seen only without scripts. */
+.photo-item .photo-more {
+    display: none;
+}
+
+@media (scripting: none) {
+    .photo-item .photo-more {
+        display: block;
+        margin-top: 6px;
+        font-size: 15px;
+    }
+}
+
 .photo-item figcaption {
     margin-top: 10px;
     font-size: 15px;

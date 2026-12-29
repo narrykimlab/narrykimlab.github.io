@@ -149,7 +149,8 @@
   // Photo viewer: <dialog class="lightbox"> on the photos page. A click on a
   // photo (a link marked data-lightbox) opens it over the darkened page; the
   // buttons, the arrow keys and a sideways swipe move through the photos in
-  // page order, newest first, wrapping round at the ends; the close button,
+  // page order, newest first, wrapping round at the ends (a card of several
+  // photos has a link for each, all but the first hidden); the close button,
   // Escape and a click on the dark ground close it, and focus goes back to the
   // photo it was opened from. A click meant for a new tab still goes to the
   // file, and so does every click where dialogs are not supported.
@@ -177,7 +178,7 @@
       const link = links[current];
       const thumb = link.querySelector('img');
       img.src = link.href;
-      img.alt = thumb ? thumb.alt : '';
+      img.alt = thumb ? thumb.alt : link.textContent;
       date.textContent = link.dataset.date || '';
       text.textContent = link.dataset.caption || '';
       count.textContent = `${current + 1} / ${links.length}`;
