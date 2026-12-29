@@ -58,6 +58,9 @@ that last longer inside cells.
             {% picture slide images/home-slider/mirna-biogenesis.jpg alt="Diagram of microRNA biogenesis, each step with its structure: in the nucleus, Pol II transcribes a pri-miRNA that Drosha and DGCR8 cut into a pre-miRNA; Xpo5 carries it to the cytoplasm, where Dicer cuts it, and the Ago maturation complex, with Hsp90, loads one strand into Ago as the mature RISC, the other strand unused." loading="lazy" %}
         </div>
         <div class="item">
+            {% picture slide images/home-slider/2612-homecoming.jpg alt="Lab members at the 25th anniversary homecoming, December 2026" loading="lazy" %}
+        </div>
+        <div class="item">
             {% picture slide images/home-slider/2511-asia-rna-club-symposium.jpg alt="Lab members at the Asia RNA Club Symposium, November 2025" loading="lazy" %}
         </div>
         <div class="item">
@@ -77,9 +80,6 @@ that last longer inside cells.
         </div>
         <div class="item">
             {% picture slide images/home-slider/2202-graduation.jpg alt="Graduation, February 2022" loading="lazy" %}
-        </div>
-        <div class="item">
-            {% picture slide images/home-slider/2108-graduation.jpg alt="Graduation, August 2021" loading="lazy" %}
         </div>
     </div>
   <a class="left carousel-control" href="#carousel" role="button" data-slide="prev">

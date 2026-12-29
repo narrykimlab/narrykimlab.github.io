@@ -1,6 +1,9 @@
 # Announcements, newest first. `date` is "Feb 26, 2025", or the year alone
 # ("2025") when the day is not known. HTML is allowed in `headline`.
 
+- date: Dec 18, 2026
+  headline: "We celebrated the 25th anniversary of our lab with a homecoming!"
+
 - date: Jul 13, 2026
   headline: 'Narry Kim wins the 2027 <a href="https://www.hfsp.org/awardees/hfsp-nakasone-award">HFSP Nakasone Award</a> for discovering noncanonical RNA tailing pathways.'
 
