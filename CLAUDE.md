@@ -248,7 +248,9 @@ update the matching rule.
 - **photos.yml** — The photos page, newest first: `period` (the heading it falls under,
   "2021–2025"), `date` ("May 2025"), `caption`, and either `photo` (a file in
   `images/photos/`) or `youtube` (a video id) with `thumb` (its thumbnail, also in
-  `images/photos/`; YouTube's `hqdefault.jpg` with the letterbox bars cut off).
+  `images/photos/`; YouTube's `hqdefault.jpg` with the letterbox bars cut off). For
+  several photos in one card, `photos`, a list of files, takes the place of `photo`: the
+  card shows the first with the number of photos, and the viewer goes through them all.
 - **internship.yml** — The undergraduate internship, /join/intern/
   (`_includes/internship.html`), every text in English (`_en`) and Korean (`_ko`): the
   Korean as the lab wrote it, the English a close translation in plain words, the same
