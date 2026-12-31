@@ -21,6 +21,29 @@
 # 3:2 on white by _tools/paper-image.py.
 
 - authors:
+    - name: D. Yoon
+      lab: true
+      full_name: Doil Yoon
+      is_first: true
+    - name: S. Lee
+      link: sunghan-lee
+      is_first: true
+    - name: Y.-B. Lee
+    - name: J. Kim
+    - name: J.-S. Kim
+    - name: H.-W. Rhee
+      is_corresponding: true
+    - name: V. N. Kim
+      link: v-narry-kim
+      is_corresponding: true
+  title: The dsRNA-proximal proteome during SARS-CoV-2 infection
+  journal: Nature Communications
+  year: 2026
+  doi: 10.1038/s41467-026-79925-4
+  url: "https://www.nature.com/articles/s41467-026-79925-4"
+  topics: [viral-rna, methods]
+
+- authors:
     - name: Y. Park
       link: yeonwoo-park
       is_corresponding: true
