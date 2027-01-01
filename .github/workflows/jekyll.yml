@@ -41,7 +41,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Setup Ruby
-        uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199 # v1.338.0
+        uses: ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
         with:
           # ruby-version is read from .ruby-version
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
@@ -80,7 +80,7 @@ jobs:
       - name: Upload artifact
         if: github.event_name != 'pull_request'
         # Uploads the './_site' directory by default
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
 
   # Only main is deployed. A manual run on another branch builds and checks
   # it (Setup Pages included) and stops there.
